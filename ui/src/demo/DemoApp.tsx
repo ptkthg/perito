@@ -15,7 +15,7 @@ function Apresentacao() {
       <nav className="demo-actions" aria-label="Conheça o Perito">
         <a className="demo-primary" href="#/caso/TESTE-001/visao">Abrir a demonstração</a>
         <a href={PROJETO}>Código no GitHub</a>
-        <a href="https://portfolioptk.vercel.app">Portfólio do autor</a>
+        <a href="https://portfoliopessoal.ptkamp1.workers.dev">Portfólio do autor</a>
       </nav>
       <figure className="demo-shot">
         <a href="#/caso/TESTE-001/visao" aria-label="Abrir a demonstração a partir da captura da visão geral">
